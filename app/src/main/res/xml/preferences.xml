@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/cat_adblock">
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:iconSpaceReserved="false"
+            app:key="adblock"
+            app:summary="@string/pref_adblock_sum"
+            app:title="@string/pref_adblock" />
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:iconSpaceReserved="false"
+            app:key="sponsorblock"
+            app:summary="@string/pref_sb_sum"
+            app:title="@string/pref_sb" />
+        <MultiSelectListPreference
+            app:defaultValue="@array/sb_defaults"
+            app:dependency="sponsorblock"
+            app:entries="@array/sb_entries"
+            app:entryValues="@array/sb_values"
+            app:iconSpaceReserved="false"
+            app:key="sb_categories"
+            app:title="@string/pref_sb_cats" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/cat_playback">
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:iconSpaceReserved="false"
+            app:key="background_play"
+            app:summary="@string/pref_bg_sum"
+            app:title="@string/pref_bg" />
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:iconSpaceReserved="false"
+            app:key="auto_pip"
+            app:summary="@string/pref_pip_sum"
+            app:title="@string/pref_pip" />
+        <ListPreference
+            app:entries="@array/sleep_entries"
+            app:entryValues="@array/sleep_values"
+            app:iconSpaceReserved="false"
+            app:key="sleep_timer"
+            app:persistent="false"
+            app:title="@string/pref_sleep" />
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="battery_opt"
+            app:summary="@string/pref_battery_sum"
+            app:title="@string/pref_battery" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/cat_ui">
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:iconSpaceReserved="false"
+            app:key="float_button"
+            app:summary="@string/pref_float_sum"
+            app:title="@string/pref_float" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/cat_advanced">
+        <EditTextPreference
+            app:iconSpaceReserved="false"
+            app:key="remote_script_url"
+            app:summary="@string/pref_script_url_sum"
+            app:title="@string/pref_script_url" />
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="update_script"
+            app:title="@string/pref_script_update" />
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="clear_data"
+            app:summary="@string/pref_clear_sum"
+            app:title="@string/pref_clear" />
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="version"
+            app:selectable="false"
+            app:title="@string/pref_version" />
+    </PreferenceCategory>
+</PreferenceScreen>

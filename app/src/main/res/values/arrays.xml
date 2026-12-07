@@ -1,0 +1,43 @@
+<resources>
+    <string-array name="sleep_entries">
+        <item>Tắt</item>
+        <item>15 phút</item>
+        <item>30 phút</item>
+        <item>45 phút</item>
+        <item>60 phút</item>
+        <item>90 phút</item>
+        <item>120 phút</item>
+    </string-array>
+    <string-array name="sleep_values">
+        <item>0</item>
+        <item>15</item>
+        <item>30</item>
+        <item>45</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+    </string-array>
+    <string-array name="sb_entries">
+        <item>Tài trợ</item>
+        <item>Tự quảng bá</item>
+        <item>Kêu gọi tương tác (like/sub)</item>
+        <item>Intro / hoạt ảnh mở đầu</item>
+        <item>Outro / credits</item>
+        <item>Xem trước / tóm tắt</item>
+        <item>Đoạn không phải nhạc (video nhạc)</item>
+    </string-array>
+    <string-array name="sb_values">
+        <item>sponsor</item>
+        <item>selfpromo</item>
+        <item>interaction</item>
+        <item>intro</item>
+        <item>outro</item>
+        <item>preview</item>
+        <item>music_offtopic</item>
+    </string-array>
+    <string-array name="sb_defaults">
+        <item>sponsor</item>
+        <item>selfpromo</item>
+        <item>interaction</item>
+    </string-array>
+</resources>

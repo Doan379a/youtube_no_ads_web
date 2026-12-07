@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">YT Lite</string>
+    <string name="settings">Cài đặt</string>
+    <string name="shortcut_settings_short">Cài đặt</string>
+    <string name="shortcut_settings_long">Cài đặt YT Lite</string>
+    <string name="cat_adblock">Chặn quảng cáo</string>
+    <string name="pref_adblock">Chặn quảng cáo YouTube</string>
+    <string name="pref_adblock_sum">Chặn request quảng cáo, xoá dữ liệu quảng cáo của player, tự bỏ qua quảng cáo còn sót</string>
+    <string name="pref_sb">SponsorBlock</string>
+    <string name="pref_sb_sum">Tự bỏ qua đoạn tài trợ trong video (dữ liệu cộng đồng sponsor.ajay.app)</string>
+    <string name="pref_sb_cats">Loại đoạn cần bỏ qua</string>
+    <string name="cat_playback">Phát lại</string>
+    <string name="pref_bg">Phát nền</string>
+    <string name="pref_bg_sum">Tiếp tục phát khi tắt màn hình / thoát ra ngoài</string>
+    <string name="pref_pip">Tự động Picture-in-Picture</string>
+    <string name="pref_pip_sum">Thu nhỏ video khi bấm Home lúc đang xem</string>
+    <string name="pref_sleep">Hẹn giờ tắt</string>
+    <string name="pref_battery">Tắt tối ưu pin</string>
+    <string name="pref_battery_sum">Tránh hệ thống tự tắt app khi phát nền (nên làm trên Xiaomi/Oppo/Samsung)</string>
+    <string name="cat_ui">Giao diện</string>
+    <string name="pref_float">Hiện nút cài đặt nổi</string>
+    <string name="pref_float_sum">Nút nhỏ góc dưới để mở cài đặt (luôn có thể mở bằng cách giữ icon app)</string>
+    <string name="cat_advanced">Nâng cao</string>
+    <string name="pref_script_url">URL script bổ sung</string>
+    <string name="pref_script_url_sum">File .js tải về và chạy thêm khi YouTube thay đổi (không cần build lại app)</string>
+    <string name="pref_script_update">Cập nhật script ngay</string>
+    <string name="pref_clear">Xoá cache và đăng xuất</string>
+    <string name="pref_clear_sum">Xoá cookie, cache, dữ liệu web</string>
+    <string name="pref_version">Phiên bản</string>
+    <string name="sleep_off">Tắt</string>
+    <string name="sleep_remaining">Dừng sau %1$d phút</string>
+    <string name="cleared">Đã xoá dữ liệu web</string>
+    <string name="script_updated">Đã cập nhật script</string>
+    <string name="script_failed">Tải script thất bại: %1$s</string>
+    <string name="script_removed">Đã xoá script bổ sung</string>
+</resources>
